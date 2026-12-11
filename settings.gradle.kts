@@ -1,6 +1,6 @@
 import org.jetbrains.intellij.platform.gradle.extensions.intellijPlatform
 
-rootProject.name = "GreenRobot EventBus"
+rootProject.name = "EventBus Navigation"
 
 pluginManagement {
     plugins {
